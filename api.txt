@@ -9,14 +9,42 @@ item
 0	
 name	"create_user"
 request	
-method	"GET"
+method	"POST"
 header	[]
+body	
+mode	"raw"
+raw	'{\n    "name": "Rana",\n     "email": "rana@example.com"\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/users"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"users"
 response	[]
 1	
 name	"create_post"
 request	
-method	"GET"
+method	"POST"
 header	[]
+body	
+mode	"raw"
+raw	'{\n    "title": "My First Post",\n     "content": "Hello API", \n     "user_id": 1\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/posts"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
 response	[]
 2	
 name	"get_users"
@@ -33,24 +61,72 @@ response	[]
 4	
 name	"update_post"
 request	
-method	"GET"
+method	"PUT"
 header	[]
+body	
+mode	"raw"
+raw	'{\n    "title": "Updated Title"\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/posts/1"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+1	"1"
 response	[]
 5	
 name	"update_user"
 request	
-method	"GET"
+method	"PUT"
 header	[]
+body	
+mode	"raw"
+raw	'  {\n       \n        "name": "Rana updated",\n        "email": "rana@example.com"\n      \n    }'
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/users/1"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"users"
+1	"1"
 response	[]
 6	
 name	"delete_user"
 request	
-method	"GET"
+method	"DELETE"
 header	[]
+url	
+raw	"http://localhost:3000/users/1"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"users"
+1	"1"
 response	[]
 7	
 name	"delete_post"
 request	
-method	"GET"
+method	"DELETE"
 header	[]
+url	
+raw	"http://localhost:3000/posts/1"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+1	"1"
 response	[]
