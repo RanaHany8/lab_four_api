@@ -1,0 +1,56 @@
+	
+info	
+_postman_id	"c6e6bf12-12b1-4468-bbd5-fc708b04432e"
+name	"lab-four-mvc"
+schema	"https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+_exporter_id	"51802651"
+_collection_link	"https://ranahany1003-6484689.postman.co/workspace/Rana-Hany's-Workspace~ddaba478-76f9-418f-884b-73084bd7e0f7/collection/51802651-c6e6bf12-12b1-4468-bbd5-fc708b04432e?action=share&source=collection_link&creator=51802651"
+item	
+0	
+name	"create_user"
+request	
+method	"GET"
+header	[]
+response	[]
+1	
+name	"create_post"
+request	
+method	"GET"
+header	[]
+response	[]
+2	
+name	"get_users"
+request	
+method	"GET"
+header	[]
+response	[]
+3	
+name	"get_posts"
+request	
+method	"GET"
+header	[]
+response	[]
+4	
+name	"update_post"
+request	
+method	"GET"
+header	[]
+response	[]
+5	
+name	"update_user"
+request	
+method	"GET"
+header	[]
+response	[]
+6	
+name	"delete_user"
+request	
+method	"GET"
+header	[]
+response	[]
+7	
+name	"delete_post"
+request	
+method	"GET"
+header	[]
+response	[]
